@@ -43,7 +43,7 @@ docs/ALGORITHM.md             method description
 ## Installation
 
 ```bash
-git clone https://github.com/gfsamaras/beso-hydrogel.git
+git clone https://github.com/<OWNER>/beso-hydrogel.git
 cd beso-hydrogel
 python -m pip install -r requirements.txt      # Python >= 3.10
 bash run_tests.sh                              # builds a synthetic case and runs all tests
@@ -77,12 +77,12 @@ The demo runs the complete optimisation loop on a synthetic block mesh. The "sol
 | `F_Mesh_mat_mapped.k` | the **pristine** (unaugmented) tet mesh, with element PID = `off1` + density bin |
 | `element_ids.txt` | design region: IDs of the elements allowed to receive hydrogel |
 | `Parameters.k` | `R TEND`, `R TINT`, `I off1` |
-| `bonemats/ELASTIC_MATS.k` | `*MAT_ELASTIC` density bins (bin *b*: density ρ_b, modulus E_b) |
+| `bonemats/ELASTIC_MATS.k` | `*MAT_ELASTIC` density bins (bin $b$: density $\rho_b$, modulus $E_b$) |
 | `bonemats/001_Prop_Bone_10node.k` | `*PART` per bin (PID = MID = bin) |
 
 Copy the files of `beso/` and `slurm/` into the case folder. The scripts are run from there.
 
-The hydrogel is modelled as a density increase. An element that receives hydrogel is moved to the bin whose density is closest to ρ + Δρ (default Δρ = 0.2 g/cm³, `--delta-rho`).
+The hydrogel is modelled as a density increase. An element that receives hydrogel is moved to the bin whose density is closest to $\rho + \Delta\rho$ (default $\Delta\rho = 0.2\ \mathrm{g/cm^3}$, `--delta-rho`).
 
 ### 2. Solver settings
 
@@ -118,7 +118,7 @@ sbatch --export=ALL,VF=0.10,ANGLES="0deg 15deg 30deg min15deg min30deg",BESO_ARG
 
 There are two ways to combine the angles:
 
-* `--combine sum` (the default) maximises the weighted mean of r_k = U_k / U_k⁰.
+* `--combine sum` (the default) maximises the weighted mean of $r_k = U_k / U_k^{(0)}$.
 * `--combine softmin --p 16` maximises a smooth worst case.
 
 `--weights` sets the importance of each angle, for example the probability of each fall direction.
