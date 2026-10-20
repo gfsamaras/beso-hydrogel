@@ -43,7 +43,7 @@ docs/ALGORITHM.md             method description
 ## Installation
 
 ```bash
-git clone https://github.com/<OWNER>/beso-hydrogel.git
+git clone https://github.com/gfsamaras/beso-hydrogel.git
 cd beso-hydrogel
 python -m pip install -r requirements.txt      # Python >= 3.10
 bash run_tests.sh                              # builds a synthetic case and runs all tests

@@ -8,7 +8,7 @@ authors:
 version: 1.0.0
 date-released: 2026-10-20
 license: MIT
-repository-code: "https://github.com/<OWNER>/beso-hydrogel"
+repository-code: "https://github.com/gfsamaras/beso-hydrogel"
 keywords:
   - topology optimisation
   - BESO
