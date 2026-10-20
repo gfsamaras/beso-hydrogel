@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "beso-hydrogel: bi-directional evolutionary structural optimisation of hydrogel augmentation patterns in finite-element femur models"
+authors:
+  - family-names: Samaras
+    given-names: Georgios
+    affiliation: "ETH Zurich"
+version: 1.0.0
+date-released: 2026-10-20
+license: MIT
+repository-code: "https://github.com/<OWNER>/beso-hydrogel"
+keywords:
+  - topology optimisation
+  - BESO
+  - finite element analysis
+  - LS-DYNA
+  - femur
+  - sideways fall
+  - hydrogel augmentation

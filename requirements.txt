@@ -1,0 +1,5 @@
+numpy>=1.24
+scipy>=1.10          # neighbour search / smoothing in the visualisation
+matplotlib>=3.7      # figures (visualize, similarity, crosseval, reinforcement)
+scikit-image>=0.21   # smooth iso-surface of the pattern (beso_visualize.py)
+lasso-python>=2.0    # reads LS-DYNA binout; not needed for --dry-run, the tests or the mock demo

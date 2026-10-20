@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# generated example / test data
+examples/synthetic_case/
+examples/*_mockrun/
+
+# solver output and optimisation results (never commit model or patient-derived data)
+binout*
+d3*
+messag*
+eloutdet
+glstat
+matsum
+nodout
+rcforc
+secforc
+spcforc
+*.npz
+opt_eids*.txt
+history*.csv
+beso_*.out
+beso_*.err
+visualization/
+crosseval/
+eval/
+
+# meshes and models (specimen-derived data must stay out of the repository)
+*.k
+*.dyn
+!examples/**/*.k
+
+# OS
+.DS_Store
+._*
