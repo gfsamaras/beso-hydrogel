@@ -2,7 +2,7 @@
 beso_kfile.py  --  minimal, dependency-free LS-DYNA keyword-file helpers
 =========================================================================
 
-WHY THIS FILE EXISTS
+FILE DESCRIPTION
 --------------------
 The original BESO scripts used the in-house `hippy_dyna` package to read the
 mesh into memory, edit element part-IDs (PIDs) and write the whole deck back.
